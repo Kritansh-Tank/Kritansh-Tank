@@ -167,3 +167,49 @@ public class KritanshTank {
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 </div>
+
+<a href="https://github.com/kritansh-tank"><img src="https://www.gitskins.com/api/section/creative-hero?username=kritansh-tank&amp;pal=lime&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F99326438%3Fu%3D49f4a0241e9a96099a029ae645e3e4d6579be549%26v%3D4" width="100%" alt="Hi, I'm Kritansh Tank" /></a>
+
+<p><a href="https://github.com/kritansh-tank">GitHub</a> &nbsp;/&nbsp; <a href="https://kritansh-tank.github.io/Portfolio/">Website</a></p>
+
+## (01) About
+
+Full-stack developer exploring backend systems, data engineering, and scalable cloud architectures
+
+Right now I'm working on **[dellivery-ndr-rescue](https://github.com/Kritansh-Tank/dellivery-ndr-rescue)**: Multilingual WhatsApp NDR rescue agent (EN/Hinglish/HI/TA) with idempotent TMS write-backs, PII redaction, ops console, Groq LLM &amp; Twilio voice fallback — built on Cloudflare Workers + D1.
+
+## (02) Selected work
+
+**01** &nbsp; **[dellivery-ndr-rescue](https://github.com/Kritansh-Tank/dellivery-ndr-rescue)** — Multilingual WhatsApp NDR rescue agent (EN/Hinglish/HI/TA) with idempotent TMS write-backs, PII redaction, ops console, Groq LLM &amp; Twilio voice fallback — built on Cloudflare Workers + D1<br><sub>TypeScript</sub>
+
+**02** &nbsp; **[geospatial-measurement-api](https://github.com/Kritansh-Tank/geospatial-measurement-api)** — A FastAPI backend that accepts Shapefile (.zip) and KML files, extracts geographic features, and returns CRS-aware measurements — area for Polygons, length for LineStrings<br><sub>Python</sub>
+
+**03** &nbsp; **[sweety](https://github.com/Kritansh-Tank/sweety)** — A full-stack web app that lets a diabetes patient record up to 4 blood glucose readings per day and view daily, month-to-date, and monthly reports. Includes a doctor role that can view reports of assigned patients<br><sub>JavaScript</sub>
+
+**04** &nbsp; **[green-trace](https://github.com/Kritansh-Tank/green-trace)** — AI agent that analyses your carbon footprint and builds a personalised week-by-week Action Plan. Built with Next.js, Groq (Llama 3.1), ReAct agent loop, and an MCP server<br><sub>TypeScript</sub>
+
+**05** &nbsp; **[rechain-property-registry](https://github.com/Kritansh-Tank/rechain-property-registry)** — PropertyRegistry smart contract on Polygon Amoy testnet with React + ethers.js frontend integration — Block Sherpa technical assessment<br><sub>TypeScript</sub>
+
+## (03) Toolbox
+
+<p><img src="https://skillicons.dev/icons?i=jupyter,typescript,javascript,python,css,html&theme=dark" alt="Jupyter Notebook, TypeScript, JavaScript, Python, CSS, HTML" /></p>
+
+## (04) By the numbers
+
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">767</td><td align="right">3 days</td><td align="right">5 days</td><td align="right">5</td><td align="right">105</td></tr>
+</tbody>
+</table>
+
+<sub>Top languages</sub><br />
+<b>Jupyter Notebook</b> 55% &nbsp;·&nbsp; <b>TypeScript</b> 11% &nbsp;·&nbsp; <b>JavaScript</b> 10% &nbsp;·&nbsp; <b>Python</b> 9% &nbsp;·&nbsp; <b>CSS</b> 5%
+
+## (05) Say hi
+
+<a href="https://github.com/kritansh-tank">GitHub</a> &nbsp;/&nbsp; <a href="https://kritansh-tank.github.io/Portfolio/">Website</a>
+
+---
+
+<sub>Creative Developer · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kritansh-tank">GitSkins</a></sub>
