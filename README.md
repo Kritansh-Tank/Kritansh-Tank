@@ -28,12 +28,10 @@
 
 ```java
 public class KritanshTank {
-    String   location   = "Jhumri Telaiya, Koderma, Jharkhand, India 🇮🇳";
+    String   location   = "Bengaluru, Karnataka, India 🇮🇳";
     String   role       = "Full Stack AI Developer";
     String   education  = "B.Tech CSE @ BVDU (9.5 CGPA) · 2021–2025";
-    String[] experience = {"Software Development Intern @ EcoReady Germany (2025)",
-                           "AI & ML Intern @ Infosys Springboard 5.0 (2024)",
-                           "Full Stack Development Intern @ Grid R&D Bengaluru (2024)"};
+    String[] experience = {"Software Development Intern @ EcoReady Germany (2025)"};
     String[] stack      = {"MERN", "Next.js", "NestJS", "Django", "FastAPI"};
     String[] aiTools    = {"LangChain", "crewAI", "LLMs", "RAG", "GenAI"};
     String[] cloud      = {"GCP", "AWS", "Azure", "Cloudflare", "Docker"};
