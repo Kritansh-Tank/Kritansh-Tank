@@ -219,7 +219,7 @@ Currently building **[dellivery-ndr-rescue](https://github.com/Kritansh-Tank/del
 
 ## (03) Experience
 
-**Software Development Intern** · EcoReady Germany  
+**Software Development Intern** · EcoReady, Germany  
 <sub>Remote · July – December 2025</sub>
 
 - Built the company's website and contributed to its first SaaS prototype, translating product requirements into functional application features.
@@ -257,7 +257,7 @@ Currently building **[dellivery-ndr-rescue](https://github.com/Kritansh-Tank/del
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,pandas&theme=dark" alt="PyTorch, TensorFlow, OpenCV, Scikit-learn, Pandas" />
 </p>
 
-<sub>LangChain · crewAI · LLMs · RAG · Generative AI</sub>
+<sub>LangChain · crewAI · LLMs · RAG · MCP · Generative AI</sub>
 
 **Databases & Vector Stores**
 
@@ -265,7 +265,7 @@ Currently building **[dellivery-ndr-rescue](https://github.com/Kritansh-Tank/del
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,firebase&theme=dark" alt="PostgreSQL, MongoDB, Redis, MySQL, Firebase" />
 </p>
 
-<sub>Pinecone · Snowflake</sub>
+<sub>Pinecone · OpenSearch · Weaviate · Elasticsearch · Snowflake</sub>
 
 **Cloud, DevOps & Infrastructure**
 
@@ -281,47 +281,12 @@ Currently building **[dellivery-ndr-rescue](https://github.com/Kritansh-Tank/del
 
 ## (05) Certifications
 
-- 🏅 **Google Cloud Certified:** Associate Cloud Engineer
-- 🏅 **Microsoft Certified:** Azure AI Apps and Agents Developer Associate
-- 🏅 **Copado Certified:** Copado AI
-- 🏅 **Copado Certified:** Copado Data 360
-- 🏅 **Copado Certified:** Agentia Advanced
+- **Google Cloud Certified:** Associate Cloud Engineer
+- **Microsoft Certified:** Azure AI Apps and Agents Developer Associate
 
 ---
 
-## (06) By the Numbers
-
-<table>
-  <thead>
-    <tr>
-      <th align="right">Contributions (last year)</th>
-      <th align="right">Current streak</th>
-      <th align="right">Longest streak</th>
-      <th align="right">Stars</th>
-      <th align="right">Repositories</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="right">767</td>
-      <td align="right">3 days</td>
-      <td align="right">5 days</td>
-      <td align="right">5</td>
-      <td align="right">105</td>
-    </tr>
-  </tbody>
-</table>
-
-<sub>Top languages</sub><br />
-<b>Jupyter Notebook</b> 55% &nbsp;·&nbsp;
-<b>TypeScript</b> 11% &nbsp;·&nbsp;
-<b>JavaScript</b> 10% &nbsp;·&nbsp;
-<b>Python</b> 9% &nbsp;·&nbsp;
-<b>CSS</b> 5%
-
----
-
-## (07) Say Hi
+## (06) Say Hi
 
 Building something interesting or looking to collaborate?
 
@@ -336,5 +301,5 @@ Building something interesting or looking to collaborate?
 ---
 
 <div align="center">
-  <sub>Full Stack AI Developer · Cloud Enthusiast · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=kritansh-tank">GitSkins</a></sub>
+  <sub>Full Stack AI Developer · Cloud Enthusiast </sub>
 </div>
