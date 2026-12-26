@@ -20,7 +20,7 @@
 Full Stack AI Developer building production-oriented web applications, backend systems, AI-powered workflows, and scalable cloud architectures.
 
 - **Location:** Bengaluru, Karnataka, India 🇮🇳
-- **Education:** B.Tech in Computer Science & Engineering @ Bharati Vidyapeeth (Deemed to be University) · 9.5 CGPA · 2021–2025
+- **Education:** B.Tech in CSE @ Bharati Vidyapeeth Deemed University, Navi Mumbai · 9.5 CGPA · 2021–2025
 - **Experience:** Software Development Intern @ EcoReady Germany · Remote · Jul–Dec 2025
 - **Focus:** Full Stack Development, Backend Engineering, Generative AI, RAG, Cloud & DevOps.
 
