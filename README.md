@@ -215,6 +215,9 @@ Currently building **[dellivery-ndr-rescue](https://github.com/Kritansh-Tank/del
 **05** &nbsp; **[rechain-property-registry](https://github.com/Kritansh-Tank/rechain-property-registry)** — PropertyRegistry smart contract deployed on Polygon Amoy testnet, integrated with a React frontend using ethers.js as part of the Block Sherpa technical assessment.
 <br><sub>TypeScript · React · ethers.js · Polygon Amoy</sub>
 
+**06** &nbsp; **[smart-manufacturing-iot-lakehouse-platform](https://github.com/Kritansh-Tank/smart-manufacturing-iot-lakehouse-platform)** — Scalable, governed IoT data lakehouse platform built on Databricks using Medallion Architecture (Bronze, Silver, Gold) for manufacturing telemetry ingestion, predictive maintenance analytics, production tracking, data quality validation, and enterprise data governance.
+<br><sub>Python · PySpark · Databricks · Delta Lake · Apache Spark · Unity Catalog · SQL · Structured Streaming · Azure Data Lake Storage Gen2</sub>
+
 ---
 
 ## (03) Experience
